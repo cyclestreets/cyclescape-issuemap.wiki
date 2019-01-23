@@ -6,7 +6,7 @@
 
 [lcc.org.uk/pages/consultation-map](https://lcc.org.uk/pages/consultation-map)
 
-The above instances satisfied the original motivation for the project - to encourage and better enable the various cycle campaigning groups in London to work with the London Cycling Campaign staff in working out responses to consultations from the various highway authorities.
+The above instances have satisfied the original motivation for the project - to better enable the various cycle campaigning groups in London to coordinate and work with the London Cycling Campaign staff in working on responses to consultations from the various highway authorities.
 
 ### January 2019
 [camdencyclists.org.uk/cyclescape-roadwork-map/](http://camdencyclists.org.uk/cyclescape-roadwork-map/)
