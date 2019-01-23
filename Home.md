@@ -1,7 +1,7 @@
 # Issue map blog
 
 ## Deployments to date
-### August 2017
+### December 2016
 [camdencyclists.org.uk/cyclescape-issue-map/](http://camdencyclists.org.uk/cyclescape-issue-map/)
 
 [lcc.org.uk/pages/consultation-map](https://lcc.org.uk/pages/consultation-map)
